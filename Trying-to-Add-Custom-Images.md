@@ -5,5 +5,5 @@ Figure 10:
 
 - (Fig. 10) Alter the following:
   - If adding 1 image and/or text file -> go to the "Single" tab to upload a single image
-  - If adding 1 image and/or text file -> go to the "Batch" tab to select & upload an entire folder's contents (only .jpg & .png files are added)
+  - If adding multiple images and/or text files -> go to the "Batch" tab to select & upload an entire folder's contents (only .jpg & .png files are added)
   - To **copy** files to the dataset directory, check the copy checkbox before saving image/s and/or tag/s
