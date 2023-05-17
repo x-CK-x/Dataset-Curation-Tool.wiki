@@ -2,7 +2,8 @@
 
 ## Topics to be Covered:
 
-- ![Attempting to Download Data ( **1** )](https://github.com/x-CK-x/Dataset-Curation-Tool/wiki/Trying-to-Download-Data)
+![Attempting to Download Data ( **1** )](https://github.com/x-CK-x/Dataset-Curation-Tool/wiki/Trying-to-Download-Data)
+
 - Attempting to Add Custom Images ( **2** )
 - Attempting to Download Model/s & Other Repositories ( **3** )
 - Attempting to Use AutoTag Model on Custom Images ( **4** )
