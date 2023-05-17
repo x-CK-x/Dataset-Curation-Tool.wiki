@@ -3,10 +3,36 @@
 Figure 7:
 ![Image Gallery / Tag Editor](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/42e966f55c4b5140fb851b2a2c8e305eec8544f4/wiki_assets/7.png)
 
+- (Fig. 7) Alter the following:
+  - After the dataset directory structure has been generated **AND** that there is data in the img_downloads folder ( proceed )
+  - Click on the file type to be observed and/or edited (refer to Fig. 11)
+
+Figure 11:
 ![base-gallery](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/c5e6ced44f765b82d42e91e8593365d3cda45d02/wiki_assets/base-gallery.png)
 
+
+- (Fig. 11) Alter the following:
+  - User may now select several features to either refine their search of image/s & tag/s or edit them
+  - ( **NOTE** ) When searching and/or applying settings/changes to images, be sure to select the checkboxes of what to apply the changes to (i.e. if changes to searched images are desired, then select the searched checkbox and file type/s having been searched)
+  - ( **NOTE** ) Changes made to image/s and/or tag/s are not permanent **until** the save button is applied
+    - A search bar is provided with an example of providing a **positive** and **negative** tag to search image/s to for, this can be expanded to "any" set of positive and negative tags
+    - (Optional) Sort images by date
+    - (Optional) Check the checkbox for selecting multiple images to apply changes to
+    - Select any image to begin Adding and/or Removing Tag/s
+    - To add a tag/s simply type in the tags as per the example above the textbox and press enter as seen in Fig. 12 and (batch mode is when "any" of the file type checkboxes are pressed)
+    - To remove tag/s simply select them as seen in Fig. 13 and click remove (batch mode is when "any" of the file type checkboxes are pressed)
+    - To multi-select images for additional batch mode configurations, simply check the "Multi-Select" checkbox and begin selecting files as seen in Fig. 14
+    - Removing image/s follows the same progression as removing tag/s. "**ANY**" image/s with the selected tag/s will be deleted. (RECALL) changes are only made permanent when pressing the save button.
+    
+
+Figure 12:
 ![base-gallery-select](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/c5e6ced44f765b82d42e91e8593365d3cda45d02/wiki_assets/base-gallery-select.png)
 
+
+Figure 13:
 ![base-gallery-tags-select](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/c5e6ced44f765b82d42e91e8593365d3cda45d02/wiki_assets/base-gallery-tags-select.png)
 
+
+Figure 14:
 ![base-gallery-multi-select](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/c5e6ced44f765b82d42e91e8593365d3cda45d02/wiki_assets/base-gallery-multi-select.png)
+
