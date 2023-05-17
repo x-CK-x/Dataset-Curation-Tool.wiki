@@ -1,17 +1,3 @@
-# Tutorial for Using the WebUI (Covering Different Uses)
-
-## Topics to be Covered:
-
-- Attempting to Download Data ( **1** )
-- Attempting to Add Custom Images ( **2** )
-- Attempting to Download Model/s & Other Repositories ( **3** )
-- Attempting to Use AutoTag Model on Custom Images ( **4** )
-- Attempting to Edit Tag/s ( **5** )
-- Attempting to View Statistics of Various Tag Categories for All Images ( **6** )
-- Attempting to **quickly** prototype data locally to apply the **auto-config** option in the cloud ( **7** )
-
-### Trying to Download Data ( **1** )
-
 Fig. 0 through Fig. 6 are used
 
 - (Fig. 0) Alter the following:
