@@ -43,7 +43,7 @@ Figure 5:
 - (Fig. 5) Alter the following:
   - (Optional) If the user desires to apply additional changes to all images all at once, there are the following options on Fig. 5
     - Provide a path to file with single tags on each line to remove from all images after pressing the remove button
-    - Provide a path to file with comma separated tag pairs on each line to replace from all images the first tag and replacing with a "**TAG SEQUENCE*" after pressing the remove button (i.e. **tag_to_replace, replacement_tags_comma_separated**)
+    - Provide a path to file with comma separated tag pairs on each line to replace from all images the first tag and replacing with a "**TAG SEQUENCE**" after pressing the remove button (i.e. **tag_to_replace, replacement_tags_comma_separated**)
     - search for a particular tag and/or multiple, the tag/s to use, and the option of the tag/s to go before or after the tag/s being searched for
 
 
