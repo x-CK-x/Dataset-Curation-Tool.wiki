@@ -36,3 +36,16 @@ Figure 13:
 Figure 14:
 ![base-gallery-multi-select](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/c5e6ced44f765b82d42e91e8593365d3cda45d02/wiki_assets/base-gallery-multi-select.png)
 
+
+Figure 5:
+![Additional Components Config](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/42e966f55c4b5140fb851b2a2c8e305eec8544f4/wiki_assets/5.png)
+
+- (Fig. 5) Alter the following:
+  - (Optional) If the user desires to apply additional changes to all images all at once, there are the following options on Fig. 5
+    - Provide a path to file with single tags on each line to remove from all images after pressing the remove button
+    - Provide a path to file with comma separated tag pairs on each line to replace from all images the first tag and replacing with a "**TAG SEQUENCE*" after pressing the remove button (i.e. **tag_to_replace, replacement_tags_comma_separated**)
+    - search for a particular tag and/or multiple, the tag/s to use, and the option of the tag/s to go before or after the tag/s being searched for
+
+
+
+
