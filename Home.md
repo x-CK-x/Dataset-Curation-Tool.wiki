@@ -1,6 +1,6 @@
 # Tutorial for Using the WebUI (Covering Different Uses)
 
-## Topics to be Covered:
+## Topics Covered:
 
 - [Attempting to Download Data ( **1** )](https://github.com/x-CK-x/Dataset-Curation-Tool/wiki/Trying-to-Download-Data)
 - [Attempting to Add Custom Images ( **2** )](https://github.com/x-CK-x/Dataset-Curation-Tool/wiki/Trying-to-Add-Custom-Images)
