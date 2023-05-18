@@ -4,7 +4,7 @@
 
 - [Attempting to Download Data ( **1** )](https://github.com/x-CK-x/Dataset-Curation-Tool/wiki/Trying-to-Download-Data)
 - [Attempting to Add Custom Images ( **2** )](https://github.com/x-CK-x/Dataset-Curation-Tool/wiki/Trying-to-Add-Custom-Images)
-- [Attempting to Download Model/s & Other Repositories ( **3** )](https://github.com/x-CK-x/Dataset-Curation-Tool/wiki/Trying-to-Download-Model-s-&-Other-Repositories)
+- [Attempting to Download Model/s & Other Repositories ( **3** )](https://github.com/x-CK-x/Dataset-Curation-Tool/wiki/Trying-to-Download-Models-&-Other-Repositories)
 - [Attempting to Use AutoTag Model on Custom Images ( **4** )](https://github.com/x-CK-x/Dataset-Curation-Tool/wiki/Trying-to-Use-AutoTag-Model-on-Custom-Images)
 - [Attempting to Edit Tag/s ( **5** )](https://github.com/x-CK-x/Dataset-Curation-Tool/wiki/Trying-to-Edit-Tags)
 - [Attempting to View Statistics of Various Tag Categories for All Images ( **6** )](https://github.com/x-CK-x/Dataset-Curation-Tool/wiki/Trying-to-View-Statistics-of-Various-Tag-Categories-for-All-Images)
