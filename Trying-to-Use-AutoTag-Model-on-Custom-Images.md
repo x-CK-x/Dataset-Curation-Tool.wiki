@@ -8,7 +8,7 @@ Fig. 15
   - Select the model to use from the dropdown menu
   - Select the *Single* or *Batch* Tab
   - Select the desired threshold
-  - Provide the path to the folder contain the image/s running inference on
+  - Provide the path to the folder containing the image/s
 
 Fig. 16
 ![add-data-tags-select](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/c5e6ced44f765b82d42e91e8593365d3cda45d02/wiki_assets/add-data-tags-select.png)	
