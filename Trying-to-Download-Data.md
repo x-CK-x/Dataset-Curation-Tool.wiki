@@ -4,8 +4,8 @@ Figure 0:
 - (Fig. 0) Alter the following:
   - Rename the batch directory path to the folder to be created to store your primary dataset
   - (Optional) If a different Tag Order is desired, then use the existing tags in the text box to configure the order as needed
-  - (Optional) Prepend any set of tag/s needed
-  - (Optional) Append any set of tag/s needed
+  - Prepend any set of tag/s needed --- these are filled in by default (remove and/or replace as necessary)
+  - Append any set of tag/s needed --- these are filled in by default (remove and/or replace as necessary)
   - (Optional) If a new settings config is desired, then change the name of the JSON file in the textbox & check the Create New Config checkbox
   - (Optional) ANY non-default configs the user wants to use can be loaded automatically with the dropdown menu
   - Always remember to **Apply & Save Settings** when done making manual changes
