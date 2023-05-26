@@ -11,6 +11,7 @@ Fig. 15
   - ( **NOTE** ) Batch mode will **AUTOMATICALLY** apply & save w.r.t. the chosen settings made prior to clicking the "Interrogate" button
   - Select the model to use from the dropdown menu
   - Select the *Single* or *Batch* Tab
+    - Select your image/s respectively
   - Select the desired threshold
   - Provide the path to the folder containing the image/s
   - Select one of the write tag options (e.g. "Merge" will insert tag/s meeting the criteria of the *Use Tag/s* menu matching the category ordering of the tag/s already present in the file being written to)
