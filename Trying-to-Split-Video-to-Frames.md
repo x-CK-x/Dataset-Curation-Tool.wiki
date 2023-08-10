@@ -1,5 +1,3 @@
-### Trying to Split Video to Frames ( **7** )
-
 Figure 11:
 ![Add Custom Dataset](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/2474faa94f48ca5dbb8de3545c6c7844fd14b3df/wiki_assets/v4WebUI_page_5_right_empty.png)
 
