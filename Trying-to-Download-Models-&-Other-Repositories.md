@@ -1,5 +1,5 @@
 Figure 9:
-![Download Extra/s](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/42e966f55c4b5140fb851b2a2c8e305eec8544f4/wiki_assets/9.png)
+![Download Extra/s](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/063fc0bbe824285a2331ca17cc292c46aa2f3dc5/wiki_assets/v4WebUI_page_4.png)
 
 
 - (Fig. 9) Alter the following:
