@@ -3,6 +3,8 @@
 ## IMPORTANT: Please install the necessary requirements on your Operating System before proceeding with the options below
 https://github.com/x-CK-x/Dataset-Curation-Tool
 
+## Wiki is currently a (WIP) for version **4** of the webUI
+
 ## Topics Covered:
 
 - [Attempting to Download Data ( **1** )](https://github.com/x-CK-x/Dataset-Curation-Tool/wiki/Trying-to-Download-Data)
