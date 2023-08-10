@@ -1,9 +1,7 @@
-# Tutorial for Using the WebUI (Covering Different Uses)
+# Tutorial for Using **Version 4** of the WebUI
 
 ## IMPORTANT: Please install the necessary requirements on your Operating System before proceeding with the options below
 https://github.com/x-CK-x/Dataset-Curation-Tool
-
-## Wiki is currently a (WIP) for version **4** of the webUI
 
 ## Topics Covered:
 
