@@ -4,4 +4,4 @@ Figure 21:
 
 - (Fig. 21) Alter the following:
   - Image Tool, Crop Tool, Sketch, & Colored Sketch Tool/s for use on image/s themselves and/or for creating masks for image/s
-  - Data Can be quickly sent back and forth to other tab/s and image editor/s for user convenience
+  - Data Can be quickly sent back and forth to other tab/s and image editor/s for user convenience (with the selector dropdown menu)
