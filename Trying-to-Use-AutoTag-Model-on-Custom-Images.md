@@ -1,5 +1,3 @@
-### Trying to Use AutoTag Model on Custom Images ( **4** )
-
 #### Make sure to download the model using the wiki page suggested here prior to using the model in the steps outlined below: https://github.com/x-CK-x/Dataset-Curation-Tool/wiki/Trying-to-Download-Models-&-Other-Repositories
 
 
