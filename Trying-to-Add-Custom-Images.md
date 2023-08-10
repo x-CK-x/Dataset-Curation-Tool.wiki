@@ -1,4 +1,4 @@
-### Trying to Add Custom Images ( **2** )
+### Trying to Add Custom Images ( **1** )
 
 Figure 10:
 ![Add Custom Dataset](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/f0d14abbf0e4913f2b12fb794b8ced4b3b547b4f/wiki_assets/v4WebUI_page_5_left_empty.png)
