@@ -1,5 +1,5 @@
 Figure 0:
-![General Config](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/42e966f55c4b5140fb851b2a2c8e305eec8544f4/wiki_assets/0.png)
+![General Config](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/74f6877383bddfd9c0d8e9587ab983e63936f89f/wiki_assets/v4WebUI_page_1_tab_1.png)
 
 - (Fig. 0) Alter the following:
   - Rename the batch directory path to the folder to be created to store your primary dataset
@@ -11,7 +11,7 @@ Figure 0:
   - Always remember to **Apply & Save Settings** when done making manual changes
 
 Figure 1:
-![Image Stats Config](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/42e966f55c4b5140fb851b2a2c8e305eec8544f4/wiki_assets/1.png)
+![Image Stats Config](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/74f6877383bddfd9c0d8e9587ab983e63936f89f/wiki_assets/v4WebUI_page_1_tab_2.png)
 
 - (Fig. 1) Alter the following:
   - (Optional) Resize Param, can be completely toggled OFF in (Fig. 2) if not desired. If it is desired, then **note** that any image with it's Length or Width **above** than the slider value will be resized (down)
@@ -19,14 +19,14 @@ Figure 1:
   - Always remember to **Apply & Save Settings** when done making manual changes
 
 Figure 2:
-![Checkbox Config](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/42e966f55c4b5140fb851b2a2c8e305eec8544f4/wiki_assets/2.png)
+![Checkbox Config](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/74f6877383bddfd9c0d8e9587ab983e63936f89f/wiki_assets/v4WebUI_page_1_tab_3.png)
 
 - (Fig. 2) Alter the following:
   - Only checked features are applied for each of the Collection, Downloading, & Resizing Steps (ONLY Apply what is desired)
   - Always remember to **Apply & Save Settings** when done making manual changes
 
 Figure 3:
-![Required Tags Config](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/42e966f55c4b5140fb851b2a2c8e305eec8544f4/wiki_assets/3.png)
+![Required Tags Config](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/74f6877383bddfd9c0d8e9587ab983e63936f89f/wiki_assets/v4WebUI_page_1_tab_4.png)
 
 - (Fig. 3) Alter the following:
   - To Add **Required** Tag/s, either manually enter them **comma** separated, or drop a text file on the right panel to parse **comma** separated tag/s
@@ -35,7 +35,7 @@ Figure 3:
   - Always remember to **Apply & Save Settings** when done making manual changes
 
 Figure 4:
-![Blacklist Tags Config](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/42e966f55c4b5140fb851b2a2c8e305eec8544f4/wiki_assets/4.png)
+![Blacklist Tags Config](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/74f6877383bddfd9c0d8e9587ab983e63936f89f/wiki_assets/v4WebUI_page_1_tab_5.png)
 
 - (Fig. 4) Alter the following:
   - To Add **Blacklist** Tag/s, either manually enter them **comma** separated, or drop a text file on the right panel to parse **comma** separated tag/s
@@ -44,7 +44,7 @@ Figure 4:
   - Always remember to **Apply & Save Settings** when done making manual changes
 
 Figure 5:
-![Additional Components Config](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/42e966f55c4b5140fb851b2a2c8e305eec8544f4/wiki_assets/5.png)
+![Additional Components Config](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/74f6877383bddfd9c0d8e9587ab983e63936f89f/wiki_assets/v4WebUI_page_1_tab_6.png)
 
 - (Fig. 5) Alter the following:
   - (Optional) Specify a path to a file with one id/md5 entry on each line; these will be skipped if present in the (Collected Data)
@@ -58,7 +58,7 @@ Figure 5:
   - Always remember to **Apply & Save Settings** when done making manual changes
 
 Figure 6:
-![Run Tab](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/42e966f55c4b5140fb851b2a2c8e305eec8544f4/wiki_assets/6.png)
+![Run Tab](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/74f6877383bddfd9c0d8e9587ab983e63936f89f/wiki_assets/v4WebUI_page_1_tab_7.png)
 
 - (Fig. 6) Alter the following:
   - Specify a path to the current working directory where the repository is running (should be autofilled)
