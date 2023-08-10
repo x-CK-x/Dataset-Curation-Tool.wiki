@@ -6,7 +6,7 @@ Figure 7:
   - Click on the file type to be observed and/or edited (refer to Fig. 11)
 
 Figure 11:
-![base-gallery](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/c5e6ced44f765b82d42e91e8593365d3cda45d02/wiki_assets/base-gallery.png)
+![base-gallery](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/6a21365305b115ebcbd2f92ca10aa62420923938/wiki_assets/v4WebUI_page_2_full.png)
 
 
 - (Fig. 11) Alter the following:
@@ -24,19 +24,19 @@ Figure 11:
     
 
 Figure 12:
-![base-gallery-select](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/c5e6ced44f765b82d42e91e8593365d3cda45d02/wiki_assets/base-gallery-select.png)
+![base-gallery-select](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/6a21365305b115ebcbd2f92ca10aa62420923938/wiki_assets/v4WebUI_page_2_image.png)
 
 
 Figure 13:
-![base-gallery-tags-select](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/c5e6ced44f765b82d42e91e8593365d3cda45d02/wiki_assets/base-gallery-tags-select.png)
+![base-gallery-tags-select](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/6a21365305b115ebcbd2f92ca10aa62420923938/wiki_assets/v4WebUI_page_2_tag_edit.png)
 
 
 Figure 14:
-![base-gallery-multi-select](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/c5e6ced44f765b82d42e91e8593365d3cda45d02/wiki_assets/base-gallery-multi-select.png)
+![base-gallery-multi-select](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/6a21365305b115ebcbd2f92ca10aa62420923938/wiki_assets/v4WebUI_page_2_multi_select.png)
 
 
 Figure 5:
-![Additional Components Config](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/42e966f55c4b5140fb851b2a2c8e305eec8544f4/wiki_assets/5.png)
+![Additional Components Config](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/6a21365305b115ebcbd2f92ca10aa62420923938/wiki_assets/v4WebUI_page_1_tab_6.png)
 
 - (Fig. 5) Alter the following:
   - (Optional) If the user desires to apply additional changes to all images all at once, there are the following options on Fig. 5
