@@ -1,7 +1,7 @@
 ### Trying to Add Custom Images ( **2** )
 
 Figure 10:
-![Add Custom Dataset](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/42e966f55c4b5140fb851b2a2c8e305eec8544f4/wiki_assets/10.png)
+![Add Custom Dataset](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/f0d14abbf0e4913f2b12fb794b8ced4b3b547b4f/wiki_assets/v4WebUI_page_5_left_empty.png)
 
 - (Fig. 10) Alter the following:
   - If adding 1 image and/or text file -> go to the "Single" tab to upload a single image
