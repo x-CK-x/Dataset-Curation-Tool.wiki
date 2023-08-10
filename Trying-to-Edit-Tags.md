@@ -1,5 +1,5 @@
 Figure 7:
-![Image Gallery / Tag Editor](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/42e966f55c4b5140fb851b2a2c8e305eec8544f4/wiki_assets/7.png)
+![Image Gallery / Tag Editor](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/063fc0bbe824285a2331ca17cc292c46aa2f3dc5/wiki_assets/v4WebUI_page_2_empty.png)
 
 - (Fig. 7) Alter the following:
   - After the dataset directory structure has been generated **AND** that there is data in the img_downloads folder ( proceed )
