@@ -23,6 +23,7 @@ Fig. 22
       4. New - Original
   - Select one of the *Use Tag/s* options to set the criteria for using the tag/s generated as seen in all three figures
   - Press "Interrogate" to generate the predictions
+
 ![Set Theory](https://64.media.tumblr.com/68267587a4255672841dc9c058d6923c/tumblr_inline_ns65j5M3wm1tnjlzc_400.gif)
 
 Fig. 16
