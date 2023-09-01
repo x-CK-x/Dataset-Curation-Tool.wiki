@@ -16,8 +16,14 @@ Fig. 22
   - Select the desired threshold
   - Provide the path to the folder containing the image/s
   - Select one of the write tag options (e.g. "Merge" will insert tag/s meeting the criteria of the *Use Tag/s* menu matching the category ordering of the tag/s already present in the file being written to)
+    - The **Merge** option has been updated to include additional tag combination options like: (If unsure, please see the below animation for reference)
+      1. Union
+      2. Intersection
+      3. Original - New
+      4. New - Original
   - Select one of the *Use Tag/s* options to set the criteria for using the tag/s generated as seen in all three figures
   - Press "Interrogate" to generate the predictions
+![Set Theory](https://64.media.tumblr.com/68267587a4255672841dc9c058d6923c/tumblr_inline_ns65j5M3wm1tnjlzc_400.gif)
 
 Fig. 16
 ![add-data-no-tags-selected](https://github.com/x-CK-x/Dataset-Curation-Tool/blob/63953ce33504579d1f1423b09d1707c1ed1e846a/wiki_assets/v4WebUI_page_5_left_no_tags_selected.png)
